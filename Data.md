@@ -12,7 +12,8 @@ A list of all available DLCs of Anno 1800. - <br> E.g. "Sunken Treasures"
 A list of all non-producing buildings. Mostly required for displaying demands. <br> - E.g. "Pub"
 
 ### ``population.json``
-A list of all population and meta info about it. <br> - E.g. "Workers", "Jornaleros"
+A list of all population and meta info about it. Stores the population per residence.<br>
+ - E.g. "Workers", "Jornaleros"
 
 ### ``producers.json``
 A list of _all_ producing buildings. Required for displaying production chains and implicitly used to display demands. <br>
