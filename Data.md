@@ -1,5 +1,7 @@
 # Description of ``/src/data``
 
+The examples are very short to give an idea of usage.
+
 ### ``consumption.json``
 Contains the consumption of the population. Src: [Needs](https://anno1800.fandom.com/wiki/Needs) - <br> E.g. ``artisans: {basic: ..., luxury: ...}``
 
